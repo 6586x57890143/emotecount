@@ -1,0 +1,8 @@
+/sessions/
+/.cache/
+/*.exe
+/bin/
+/dist/
+/countard
+/.env
+/coverage*
